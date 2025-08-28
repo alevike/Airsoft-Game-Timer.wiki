@@ -58,6 +58,8 @@ The timer uses a commonly used PN532 NFC RFID Module 13.56MHz available on any o
 
 **LoRa Module**
 
+Why LoRa? Becasue we are used to play outdoor - where usually we have poor or no mobile network coverage, the devices could be at 1-2km distance from each other (this excludes wifi) and I wanted to build a device which is not smartphone dependent; sometimes we are playing in mud, rain... 
+
 The firmware has been developed for Ebyte - E32 modules. You will need to choose the frequency of the modules based on your country requirements. 
 Example: where 433MHz allowed as open frequency you can opt for a E32 433T30D module. Refer to [this](https://www.thethingsnetwork.org/docs/lorawan/frequencies-by-country/) list for further information about the Frequency Plans by Country. 
 
