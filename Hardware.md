@@ -1,6 +1,6 @@
 The first aspect to clarify is which build path you want to follow. There are two main options:
 
-## Build Using a Standard Arduino Mega Development Board
+## Option 1: Build Using a Standard Arduino Mega Development Board (for advanced users)
 
 ***
 **Advantages:**
@@ -29,7 +29,7 @@ You may need to adapt the code or hardware to work around these limitations.
 For full pin mapping and advanced features like battery monitoring or software managed power-on/off, refer to the source code.
 
 
-## Custom-Made Airsoft Game Timer Module
+## Option 2: Custom-Made Airsoft Game Timer Module
 **Advantages:**
 Supports all advanced functionalities, including software-managed power on/off and battery monitoring.
 Wiring is greatly simplified; you only need to connect the external components (buzzer, buttons, NFC module, etc.) to the dedicated headers.
