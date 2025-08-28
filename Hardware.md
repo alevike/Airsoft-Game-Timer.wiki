@@ -44,7 +44,7 @@ The custom PCB is not yet available as a commercial product. It will be listed o
 If you are interested in obtaining the custom board, please let me know - your feedback will help prioritize production and availability.
 If you have questions about which build is right for you, or if you need help adapting the firmware for your hardware, feel free to reach out or open an issue in the repository.
 
-<img width="300" alt="TOP-3D-Preview" src="https://github.com/user-attachments/assets/4c5b4ba6-8d9d-4217-a10e-ea3610bf12c2" />
+<img width="600" alt="TOP-3D-Preview" src="https://github.com/user-attachments/assets/4c5b4ba6-8d9d-4217-a10e-ea3610bf12c2" />
 <img width="300" alt="TOP-with-LCD-3D-Preview" src="https://github.com/user-attachments/assets/f8212d91-1a69-4268-9acb-58279227c871" />
 <img width="300" alt="BOTTOM-3D-Preview" src="https://github.com/user-attachments/assets/e6a2d5b5-ac30-4f5f-9280-5cd294e89432" />
 
