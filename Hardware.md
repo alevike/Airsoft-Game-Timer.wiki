@@ -1,3 +1,4 @@
+
 The first aspect to clarify is which build path you want to follow. There are two main options:
 
 ## Option 1: Build Using a Standard Arduino Mega Development Board (for advanced users)
@@ -43,3 +44,28 @@ If you have questions about which build is right for you, or if you need help ad
 <img width="300" alt="TOP-3D-Preview" src="https://github.com/user-attachments/assets/4c5b4ba6-8d9d-4217-a10e-ea3610bf12c2" />
 <img width="300" alt="TOP-with-LCD-3D-Preview" src="https://github.com/user-attachments/assets/f8212d91-1a69-4268-9acb-58279227c871" />
 <img width="300" alt="BOTTOM-3D-Preview" src="https://github.com/user-attachments/assets/e6a2d5b5-ac30-4f5f-9280-5cd294e89432" />
+
+## Required modules
+
+**NFC module**
+
+The timer uses a commonly used PN532 NFC RFID Module 13.56MHz available on any online shopping platform like e-bay or aliexpress.
+<img width="585" alt="PN532" src="https://github.com/user-attachments/assets/1bf97fe8-3b7a-4332-88ea-d5fb70a9a267" />
+
+
+**LoRa Module**
+
+The firmware has been developed for Ebyte - E32 modules. You will need to choose the frequency of the modules based on your country requirements. 
+Example: where 433MHz allowed as open frequency you can opt for a E32 433T30D module. Refer to [this](https://www.thethingsnetwork.org/docs/lorawan/frequencies-by-country/) list for further information about the Frequency Plans by Country. 
+
+<img width="533" height="275" alt="ebyte" src="https://github.com/user-attachments/assets/11bbfcb9-994e-4cae-89f4-706362ebe982" />
+
+**Keypad**
+The usual 4x4 membrane keypad...
+ 
+<img width="528" height="466" alt="keypad" src="https://github.com/user-attachments/assets/0c33d5bd-0905-457a-ae1a-0561fa0d940b" />
+
+**12V Buzzer**
+An **active** buzzer which supports 12V. The timer is intended to be used with 3S batteries, and the full voltage is sent to the buzzer in order to achieve a louder sound. (I opted for the SFM-27 buzzers but there are many others.)
+   
+<img width="540" height="506" alt="buzzer" src="https://github.com/user-attachments/assets/beeec33f-3a3c-4385-898b-acbc37612f77" />
