@@ -6,6 +6,8 @@ This project began as a custom solution for a local airsoft club, responding to 
 
 > [<img width="400" alt="YT_image" src="https://github.com/user-attachments/assets/0d00d8ac-8c06-45b4-9674-e2a2b2f205fd" />](https://youtu.be/NJRsK-d7tqg)
 Click on the image for the video. (To do: create new one***)
+***
+
 
 With the growing interest in DIY electronics and airsoft technology, I have decided to publish the source code for the wider maker community. This release is primarily aimed at makers and hobbyists, as building the timer is not a simple plug-and-play process—especially if you choose to assemble your own hardware from scratch. The project requires a good understanding of Arduino, electronics, and module integration.
 
