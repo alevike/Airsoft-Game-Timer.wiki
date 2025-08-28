@@ -1,6 +1,6 @@
 The first aspect to clarify is which build path you want to follow. There are two main options:
 
-## Option 1 – Build Using a Standard Arduino Mega Development Board and Off-the-Shelf Modules
+## Build Using a Standard Arduino Mega Development Board
 ### Advantages:
 You can use your own components and source modules easily from the internet.
 This approach is flexible and accessible for most makers.
@@ -10,7 +10,7 @@ Some functionalities will not work on a standard Arduino Mega board because cert
 This mainly affects features such as software-managed power on/off and battery monitoring, which require dedicated circuitry not available in standard modules.
 You may need to adapt the code or hardware to work around these limitations.
 
-## Option 2 – Use the Custom-Made Airsoft Game Timer Module
+## Use the Custom-Made Airsoft Game Timer Module
 ### Advantages:
 Supports all advanced functionalities, including software-managed power on/off and battery monitoring.
 Wiring is greatly simplified; you only need to connect the external components (buzzer, buttons, NFC module, etc.) to the dedicated headers.
