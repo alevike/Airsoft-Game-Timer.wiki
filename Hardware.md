@@ -45,7 +45,7 @@ If you have questions about which build is right for you, or if you need help ad
 <img width="300" alt="TOP-with-LCD-3D-Preview" src="https://github.com/user-attachments/assets/f8212d91-1a69-4268-9acb-58279227c871" />
 <img width="300" alt="BOTTOM-3D-Preview" src="https://github.com/user-attachments/assets/e6a2d5b5-ac30-4f5f-9280-5cd294e89432" />
 
-## Required modules
+## Required modules(for both build options)
 
 **NFC module**
 
@@ -69,3 +69,10 @@ The usual 4x4 membrane keypad...
 An **active** buzzer which supports 12V. The timer is intended to be used with 3S batteries, and the full voltage is sent to the buzzer in order to achieve a louder sound. (I opted for the SFM-27 buzzers but there are many others.)
    
 <img width="540" height="506" alt="buzzer" src="https://github.com/user-attachments/assets/beeec33f-3a3c-4385-898b-acbc37612f77" />
+
+**Wire connectors - banana plug sockets - 8pcs**
+These sockets are used in the "Cut the wire" game mode, where the user will cut or unplug  the wires. Is not a mandatory solution, simple switches which have NC(normal closed) stages can be use as well. 
+ 
+<img width="544" height="451" alt="banana" src="https://github.com/user-attachments/assets/f5212d03-d561-4719-a9df-6da6b724cd3e" />
+
+
