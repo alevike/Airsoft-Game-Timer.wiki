@@ -75,6 +75,13 @@ An **active** buzzer which supports 12V. The timer is intended to be used with 3
    
 <img width="540" height="506" alt="buzzer" src="https://github.com/user-attachments/assets/beeec33f-3a3c-4385-898b-acbc37612f77" />
 
+**WS2811 pixel rings**
+
+I've used also strips, the current logic supports 2x12pixel strips or circles.
+
+<img width="497" height="397" alt="led-ring" src="https://github.com/user-attachments/assets/71bddc11-41b5-4130-91cb-97058d5b3f2f" />
+
+
 **Wire connectors - banana plug sockets - 8pcs**
 These sockets are used in the "Cut the wire" game mode, where the user will cut or unplug  the wires. Is not a mandatory solution, simple switches which have NC(normal closed) stages can be use as well. 
  
