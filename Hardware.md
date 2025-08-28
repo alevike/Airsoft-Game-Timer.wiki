@@ -50,7 +50,7 @@ If you have questions about which build is right for you, or if you need help ad
 
 ## Required modules(for both build options)
 
-**NFC module**
+**NFC module(1pc) and compatible cards(10pcs)**
 
 The timer uses a commonly used PN532 NFC RFID Module 13.56MHz available on any online shopping platform like e-bay or aliexpress. Set dipswitches for i2c communication.
 <img width="585" alt="PN532" src="https://github.com/user-attachments/assets/1bf97fe8-3b7a-4332-88ea-d5fb70a9a267" />
