@@ -1,2 +1,2 @@
-Welcome to the Airsoft-Timer-Open-Source-version wiki!
+Welcome to the Airsoft-Timer Wiki!
 
