@@ -1,4 +1,4 @@
-🕹️ ###Airsoft Game Timer
+# 🕹️ Airsoft Game# Timer
 
 The Airsoft Game Timer project began as a custom solution for a local airsoft club, built to meet the need for a reliable and flexible timing system during group games and events.
 What started as a simple idea has evolved through hundreds of hours of development, testing, and refinement into a robust and feature-rich platform for Airsoft, Paintball, and even Escape Room applications.
@@ -9,7 +9,7 @@ Originally shared only within a small circle of enthusiasts, the project is now 
 
 Click on the image for the video. (To do: create new one)
 
-⚙️ Overview
+## ⚙️ Overview
 
 The Airsoft Game Timer is a modular, programmable device that manages various gameplay scenarios through precise timing, triggering, and long range radio communication functions.
 It was designed with DIY builders and hobbyists in mind — especially those with experience in Arduino, electronics, and module integration.
@@ -19,24 +19,24 @@ While it simplifies the build, it still encourages hands-on involvement: connect
 
 Whether you’re an airsoft player, event organizer, or maker, this project provides a powerful and customizable platform to enhance your games and creative projects.
 
-🎯 Core Use Cases
+## 🎯 Core Use Cases
 Airsoft & Paintball Game Modes
 
-Domination Mode
+### Domination Mode
 Competing teams capture and hold an objective. The timer automatically tracks and logs domination time for each side.
 
-Search and Destroy
+### Search and Destroy
 Teams must locate a hidden device and arm or disarm it using NFC cards, buttons, or custom sensors.
 Perfect for bomb-defusal or sabotage missions.
 
-Cut the Wire
+### Cut the Wire
 A suspenseful mode where players must physically cut the correct wire to safely disable the timer.
 Cutting the wrong one can trigger alternate outcomes, such as a faster countdown or simulated detonation.
 
-Synchronous Domination
+### Synchronous Domination
 A strategy-driven mode where teams must simultaneously activate multiple timers at different field locations to secure the objective — promoting coordination and teamwork.
 
-Escape Room and Interactive Installations
+## Escape Room and Interactive Installations
 
 Although primarily designed for Airsoft and Paintball, the hardware architecture of the Airsoft Game Timer also makes it suitable for Escape Room applications — provided the user performs firmware customization to adapt the logic and triggers to their specific scenario.
 
@@ -57,7 +57,7 @@ Available hardware interfaces include:
 
 These hardware features allow builders to create time-based puzzles, multi-step challenges, or automated escape room mechanisms with relatively little additional circuitry — though custom firmware programming is required to tailor the logic to escape room use.
 
-💻 Programmability and Customization
+## 💻 Programmability and Customization
 
 One of the core strengths of the Airsoft Game Timer is its openness to customization.
 Through the exposed FTDI programming port, users can easily connect and upload their own firmware or modify existing code to design entirely new game modes or behaviors.
@@ -67,7 +67,7 @@ You can extend it with additional sensors, control relays, modify communication 
 
 Whether you want to fine-tune timing logic, sync multiple timers, or design a completely new mission type, the system’s open architecture makes it possible.
 
-🧩 Key Features
+## 🧩 Key Features
 
 🕹️ Multiple game modes: Domination, Search & Destroy, Cut the Wire, Synchronous Domination, and custom scenarios
 
