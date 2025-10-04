@@ -14,7 +14,22 @@ This approach is flexible and accessible for most makers.
 **Limitations:**
 Some functionalities will not work on a standard Arduino Mega board because certain physical pins required by the firmware are not exposed on the pin headers.
 This mainly affects features such as software-managed power on/off and battery monitoring, which require dedicated circuitry not available in standard modules.
-You may need to adapt the code or hardware to work around these limitations.
+You may need to adapt the code or hardware to work around these limitations. 
+
+⚠️ Disclaimer — Support & Expertise Required
+
+Building the timer on a standard Arduino Mega is intended only for advanced users with solid experience in electronics, hardware integration, and Arduino programming.
+
+Because there is an endless variety of possible component choices, wiring layouts, and modifications, we are unable to provide individual support for this build option.
+You will need to:
+
+Perform all necessary code changes and adjustments yourself (for example, adapting pin assignments, enabling/disabling features, or modifying libraries).
+
+Troubleshoot and validate your own hardware setup.
+
+Ensure safe wiring and proper power distribution.
+
+If you are new to Arduino or are looking for a ready-to-use solution, we strongly recommend waiting for or using the Custom-Made Airsoft Game Timer Module (Option 2), which is far more straightforward to assemble and maintain.
 
 **Pin Assignments**
 ### Pin Connections (Base Arduino Mega 2560)
