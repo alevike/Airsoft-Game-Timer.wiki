@@ -36,7 +36,7 @@ If you are new to Arduino or are looking for a ready-to-use solution, we strongl
 
 | Module         | Pin(s)         | Notes                       |
 |----------------|----------------|-----------------------------|
-| LCD module     | rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2 | No i2c backapck required |
+| LCD module     | rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2 | No i2c backpack required |
 | Keyboard (Keypad) | Rows: 37,36,35,34<br>Cols: 33,32,31,30 | 4x4 matrix keypad |
 | LoRa Module    | AUX: 22, M0: 23, M1: 24 | Serial2 + custom pins |
 | Buzzer         | 25             | Digital output              |
@@ -56,7 +56,7 @@ A detailed How-To guide will be provided in this wiki (*under construction).
 
 **Limitations:**
 The custom PCB is not yet available as a commercial product. It will be listed on Tindie once there is sufficient interest and demand.
-If you are interested in obtaining the timer board, please drop an e-mail to airsofttimer[at]gmail[dot]com - your feedback will help prioritize production and availability.
+If you are interested in obtaining the timer board, please drop an e-mail to airsofttimer<<at>>gmail<<dot>>com - your feedback will help prioritize production and availability.
 If you have questions about which build is right for you, or if you need help adapting the firmware for your hardware, feel free to reach out or open an issue in the repository.
 
 <img width="600" alt="TOP-3D-Preview" src="https://github.com/user-attachments/assets/4c5b4ba6-8d9d-4217-a10e-ea3610bf12c2" />
