@@ -1,4 +1,4 @@
-# 🕹️ Airsoft Game# Timer
+# 🕹️ Airsoft Game Timer
 
 The Airsoft Game Timer project began as a custom solution for a local airsoft club, built to meet the need for a reliable and flexible timing system during group games and events.
 What started as a simple idea has evolved through hundreds of hours of development, testing, and refinement into a robust and feature-rich platform for Airsoft, Paintball, and even Escape Room applications.
