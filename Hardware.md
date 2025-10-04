@@ -16,7 +16,7 @@ Some functionalities will not work on a standard Arduino Mega board because cert
 This mainly affects features such as software-managed power on/off and battery monitoring, which require dedicated circuitry not available in standard modules.
 You may need to adapt the code or hardware to work around these limitations. 
 
-⚠️ Disclaimer — Support & Expertise Required
+⚠️ Disclaimer — Expertise Required
 
 Building the timer on a standard Arduino Mega is intended only for advanced users with solid experience in electronics, hardware integration, and Arduino programming.
 
