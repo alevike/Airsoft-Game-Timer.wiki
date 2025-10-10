@@ -56,7 +56,7 @@ A detailed How-To guide will be provided in this wiki (*under construction).
 
 **Limitations:**
 The custom PCB is not yet available as a commercial product. It will be listed on Tindie once there is sufficient interest and demand.
-If you are interested in obtaining the timer board, please drop an e-mail to airsofttimer<<at>>gmail<<dot>>com - your feedback will help prioritize production and availability.
+If you are interested in obtaining the timer board, please drop an e-mail to airsofttimer[at]gmail[dot]com - your feedback will help prioritize production and availability.
 If you have questions about which build is right for you, or if you need help adapting the firmware for your hardware, feel free to reach out or open an issue in the repository.
 
 <img width="600" alt="TOP-3D-Preview" src="https://github.com/user-attachments/assets/4c5b4ba6-8d9d-4217-a10e-ea3610bf12c2" />
